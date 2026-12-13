@@ -36,7 +36,7 @@ const pronunciation = (() => {
   function play(filename, text, slow = false) {
     stop();
     const current = request;
-    const clip = new Audio('./audio/' + filename + '.mp3?v=2');
+    const clip = new Audio('./audio/' + filename + '.mp3?v=3');
     activeClip = clip;
 
     function unavailable() {
